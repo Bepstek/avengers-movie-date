@@ -11,7 +11,7 @@ const MISSION_FIELDS = [
   { label: "MISSION", value: "LIBREHA KOS DOOMSDAY" },
   { label: "SPONSOR", value: "YOU (MY HERO)" },
   { label: "MOVIE", value: "AVENGERS: DOOMSDAY" },
-  { label: "DATE", value: "DECEMBER 21, 2026" },
+  { label: "DATE", value: "DECEMBER 16, 2026" },
 ];
 
 export function MissionBriefing() {
@@ -139,7 +139,7 @@ export function MissionBriefing() {
                   AVENGERS INITIATIVE
                 </p>
                 <p className="font-mono text-[10px] uppercase tracking-[0.22em] text-white/50">
-                  FILE // 2026-12-21 · MANILA SECTOR
+                  FILE // 2026-12-16 · MANILA SECTOR
                 </p>
               </div>
             </div>

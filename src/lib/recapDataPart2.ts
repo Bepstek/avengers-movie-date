@@ -786,7 +786,7 @@ export const COMIC_READING_ORDER: ComicReadingEntry[] = [
 
 export const FINAL_PREP: FinalPrepData = {
   thirtyThings: [
-    "Avengers: Doomsday releases December 18, 2026 (our Doomsday libre day: Monday, December 21, 2026!), directed by Anthony & Joe Russo.",
+    "Avengers: Doomsday opens in Philippine cinemas on Wednesday, December 16, 2026 (ahead of its December 18, 2026 US release), directed by Anthony & Joe Russo.",
     "Robert Downey Jr. officially returns to the MCU as Victor von Doom / Doctor Doom—not Tony Stark.",
     "Doctor Doom combines genius-level science (rivaling Reed Richards) with master-level sorcery (rivaling Doctor Strange).",
     "Incursions occur when two parallel universes collide—destroying one or both realities completely.",

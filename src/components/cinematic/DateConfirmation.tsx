@@ -14,12 +14,12 @@ function downloadCalendarInvite() {
     "VERSION:2.0",
     "PRODID:-//Starlight Cinema//Avengers Movie Date//EN",
     "BEGIN:VEVENT",
-    "UID:avengers-doomsday-movie-date-20261221@starlight",
+    "UID:avengers-doomsday-libre-20261216@starlight",
     "DTSTAMP:20261203T040000Z",
-    "DTSTART;TZID=Asia/Manila:20261221T190000",
-    "DTEND;TZID=Asia/Manila:20261221T223000",
+    "DTSTART;TZID=Asia/Manila:20261216T190000",
+    "DTEND;TZID=Asia/Manila:20261216T223000",
     "SUMMARY:Avengers: Doomsday — Libre Day!",
-    "DESCRIPTION:Officially sponsored! Thank you kaayo for treating me to Avengers: Doomsday on December 21, 2026!",
+    "DESCRIPTION:Officially sponsored! Thank you kaayo for treating me to Avengers: Doomsday on Philippine opening day, December 16, 2026!",
     "END:VEVENT",
     "END:VCALENDAR",
   ].join("\r\n");
@@ -197,7 +197,7 @@ export function DateConfirmation() {
                   DATE
                 </p>
                 <p className="mt-1 font-mono text-sm sm:text-base font-semibold tracking-[0.14em] text-[#cde6a3]">
-                  DECEMBER 21, 2026
+                  DECEMBER 16, 2026
                 </p>
               </div>
 
@@ -206,7 +206,7 @@ export function DateConfirmation() {
                   DAY
                 </p>
                 <p className="mt-1 font-mono text-sm sm:text-base font-semibold tracking-[0.14em] text-[#6ce680]">
-                  MONDAY
+                  WEDNESDAY
                 </p>
               </div>
             </div>

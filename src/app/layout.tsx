@@ -33,10 +33,10 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "AVENGERS: DOOMSDAY — Libreha Kos Doomsday Pleaseeeeeee!",
   description:
-    "Please treat me to Avengers: Doomsday! Libreha kos Doomsday pleaseeeeeee — December 21, 2026.",
+    "Please treat me to Avengers: Doomsday! Libreha kos Doomsday pleaseeeeeee — opens in Philippine cinemas December 16, 2026.",
   openGraph: {
     title: "AVENGERS: DOOMSDAY — Please Treat Me to Doomsday!",
-    description: "Libreha kos Doomsday pleaseeeeeee! December 21, 2026.",
+    description: "Libreha kos Doomsday pleaseeeeeee! Opens in Philippine cinemas December 16, 2026.",
     type: "website",
   },
 };

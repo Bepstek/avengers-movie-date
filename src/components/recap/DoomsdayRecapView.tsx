@@ -198,7 +198,7 @@ export function DoomsdayRecapView() {
             Every Earth designation, Infinity &amp; Multiverse Saga turning point,
             Doctor Doom&apos;s comic &amp; MCU dossier, Franklin Richards, the X-Men,
             Jonathan Hickman&apos;s Secret Wars (2015), verified theories, and
-            watchlists—ready for our December 21, 2026 Doomsday libre watch day.
+            watchlists—ready for the December 16, 2026 Philippine cinema opening of Doomsday.
           </p>
 
           {/* Quick Jump Pills on Mobile */}

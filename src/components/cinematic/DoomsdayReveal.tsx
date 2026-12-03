@@ -171,7 +171,7 @@ export function DoomsdayReveal() {
 
         {/* Date Lockup */}
         <p className="doomsday-anim doomsday-date opacity-0 font-mono text-sm sm:text-lg font-semibold uppercase tracking-[0.34em] text-[#cee6ad]">
-          DECEMBER 21, 2026
+          DECEMBER 16, 2026 · PH CINEMAS
         </p>
 
         {/* Main Tagline */}

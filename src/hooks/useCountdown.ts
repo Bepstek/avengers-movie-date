@@ -2,8 +2,8 @@
 
 import { useEffect, useState } from "react";
 
-// Target: December 21, 2026 at 00:00:00 Asia/Manila (UTC+8)
-export const MOVIE_DATE_TARGET_ISO = "2026-12-21T00:00:00+08:00";
+// Target: December 16, 2026 at 00:00:00 Asia/Manila (UTC+8) — Philippine cinemas opening day
+export const MOVIE_DATE_TARGET_ISO = "2026-12-16T00:00:00+08:00";
 export const MOVIE_DATE_TARGET_MS = Date.parse(MOVIE_DATE_TARGET_ISO);
 
 export interface CountdownState {

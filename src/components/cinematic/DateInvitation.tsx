@@ -149,7 +149,7 @@ export function DateInvitation() {
             </div>
             <div className="inline-flex items-center gap-2 rounded-full border border-[#afdd6c]/40 bg-[#afdd6c]/12 px-4 py-2 text-xs sm:text-sm font-medium text-[#cee6aa]">
               <Calendar className="h-4 w-4 text-[#afdd6c]" />
-              <span>Date: December 21, 2026</span>
+              <span>Date: December 16, 2026 (PH Opening)</span>
             </div>
           </div>
 

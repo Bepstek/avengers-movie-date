@@ -122,7 +122,7 @@ export function CountdownExperience() {
       <div className="relative z-10 w-full max-w-4xl mx-auto flex flex-col items-center">
         <div className="countdown-reveal inline-flex items-center gap-2 rounded-full border border-[#23cb36]/45 bg-[#23cb36]/12 px-4 py-1.5 font-mono text-[10px] sm:text-xs uppercase tracking-[0.28em] text-[#7ee690]">
           <Clock className="h-3.5 w-3.5 text-[#afdd6c]" />
-          <span>ASIA / MANILA (UTC+8) · DECEMBER 21, 2026</span>
+          <span>ASIA / MANILA (UTC+8) · DECEMBER 16, 2026 (PH CINEMAS)</span>
         </div>
 
         <h2 className="countdown-reveal mt-5 font-[family-name:var(--font-display)] text-[clamp(1.75rem,5.5vw,3.4rem)] font-bold tracking-[0.1em] text-metallic">
@@ -171,7 +171,7 @@ export function CountdownExperience() {
 
         <p className="countdown-reveal mt-10 max-w-lg text-sm sm:text-base text-white/70 leading-relaxed">
           One blockbuster movie, one legendary sponsor, and every second
-          counting down to December 21, 2026.
+          counting down to December 16, 2026 (Philippine cinemas opening day).
         </p>
 
         <div className="countdown-reveal mt-9 flex flex-wrap items-center justify-center gap-3.5">
@@ -195,7 +195,7 @@ export function CountdownExperience() {
         </div>
 
         <footer className="mt-16 pt-6 border-t border-white/10 w-full max-w-md text-center font-mono text-[10px] uppercase tracking-[0.26em] text-white/35">
-          AVENGERS: DOOMSDAY · LIBREHA KOS DOOMSDAY · DEC 21, 2026
+          AVENGERS: DOOMSDAY · LIBREHA KOS DOOMSDAY · DEC 16, 2026
         </footer>
       </div>
     </section>
