@@ -6,7 +6,7 @@ import Link from "next/link";
 import { BookOpen } from "lucide-react";
 import Lenis from "lenis";
 import { ensureGsapPlugins, gsap, ScrollTrigger } from "@/lib/animations";
-import { SceneProvider, useSceneManager } from "@/lib/sceneManager";
+import { cinematicBridge, SceneProvider, useSceneManager } from "@/lib/sceneManager";
 import { AudioManager } from "@/components/audio/AudioManager";
 import { MusicController } from "@/components/audio/MusicController";
 import { SceneProgress } from "@/components/ui/SceneProgress";
@@ -30,10 +30,14 @@ function CinematicStage() {
   const { activeScene, dateAccepted, reducedMotion } = useSceneManager();
   const isPastIntro = activeScene !== "intro";
 
-  // Refresh ScrollTrigger whenever confirmation & countdown mount
+  // Refresh Lenis & ScrollTrigger whenever confirmation & countdown mount
   useEffect(() => {
     if (!dateAccepted) return;
-    const t = window.setTimeout(() => ScrollTrigger.refresh(), 140);
+    cinematicBridge.resizeScroll?.();
+    const t = window.setTimeout(() => {
+      cinematicBridge.resizeScroll?.();
+      ScrollTrigger.refresh();
+    }, 120);
     return () => window.clearTimeout(t);
   }, [dateAccepted]);
 
@@ -49,6 +53,14 @@ function CinematicStage() {
       touchMultiplier: 1.4,
     });
 
+    cinematicBridge.resizeScroll = () => {
+      lenis.resize();
+    };
+    cinematicBridge.scrollToElement = (el: HTMLElement) => {
+      lenis.resize();
+      lenis.scrollTo(el, { duration: 1.1, force: true });
+    };
+
     lenis.on("scroll", ScrollTrigger.update);
 
     const raf = (time: number) => {
@@ -58,10 +70,15 @@ function CinematicStage() {
     gsap.ticker.lagSmoothing(0);
 
     // Refresh ScrollTrigger measurements when scenes mount
-    const refreshTimer = window.setTimeout(() => ScrollTrigger.refresh(), 180);
+    const refreshTimer = window.setTimeout(() => {
+      lenis.resize();
+      ScrollTrigger.refresh();
+    }, 180);
 
     return () => {
       window.clearTimeout(refreshTimer);
+      cinematicBridge.scrollToElement = null;
+      cinematicBridge.resizeScroll = null;
       gsap.ticker.remove(raf);
       lenis.destroy();
     };

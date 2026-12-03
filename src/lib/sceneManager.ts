@@ -60,6 +60,8 @@ export interface CinematicBridgeState {
   countdownIntensity: number; // 0..1
   chromaticSpike: number; // 0..1
   pointer: { x: number; y: number };
+  scrollToElement: ((el: HTMLElement) => void) | null;
+  resizeScroll: (() => void) | null;
 }
 
 export const cinematicBridge: CinematicBridgeState = {
@@ -85,6 +87,8 @@ export const cinematicBridge: CinematicBridgeState = {
   countdownIntensity: 0,
   chromaticSpike: 0,
   pointer: { x: 0, y: 0 },
+  scrollToElement: null,
+  resizeScroll: null,
 };
 
 export const SCENE_CAMERA_PRESETS: Record<
@@ -260,12 +264,26 @@ export function SceneProvider({ children }: { children: React.ReactNode }) {
       }
 
       if (options?.scrollToDom && scene !== "intro") {
-        window.setTimeout(() => {
+        let attempts = 0;
+        const tryScroll = () => {
           const el = document.getElementById(`scene-${scene}`);
           if (el) {
-            el.scrollIntoView({ behavior: reducedMotion ? "auto" : "smooth", block: "start" });
+            cinematicBridge.resizeScroll?.();
+            if (cinematicBridge.scrollToElement && !reducedMotion) {
+              cinematicBridge.scrollToElement(el);
+            } else {
+              el.scrollIntoView({
+                behavior: reducedMotion ? "auto" : "smooth",
+                block: "start",
+              });
+            }
+          } else if (attempts < 20) {
+            attempts += 1;
+            window.requestAnimationFrame(tryScroll);
           }
-        }, 70);
+        };
+        // Wait one frame for any newly mounted sections (Confirmation / Countdown) to commit
+        window.requestAnimationFrame(() => window.requestAnimationFrame(tryScroll));
       }
     },
     [reducedMotion, syncBridgeToScene]

@@ -1,6 +1,7 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { AnimatePresence, motion } from "framer-motion";
 import { BookOpen, Clock, RotateCcw, Sparkles } from "lucide-react";
@@ -8,6 +9,10 @@ import { ensureGsapPlugins, gsap, ScrollTrigger } from "@/lib/animations";
 import { useSceneManager } from "@/lib/sceneManager";
 import { useCountdown } from "@/hooks/useCountdown";
 import { CinematicButton } from "@/components/ui/CinematicButton";
+
+const Countdown3D = dynamic(() => import("@/components/three/Countdown3D"), {
+  ssr: false,
+});
 
 function CountdownMonolith({
   value,
@@ -70,8 +75,14 @@ function CountdownMonolith({
 }
 
 export function CountdownExperience() {
-  const { dateAccepted, goToScene, replayExperience, reducedMotion } =
-    useSceneManager();
+  const {
+    dateAccepted,
+    goToScene,
+    replayExperience,
+    reducedMotion,
+    isMobile,
+    webglSupported,
+  } = useSceneManager();
   const countdown = useCountdown();
   const sectionRef = useRef<HTMLElement>(null);
 
@@ -144,6 +155,17 @@ export function CountdownExperience() {
               Avengers: Doomsday is here — thank you kaayo for the treat!
             </p>
           </motion.div>
+        ) : webglSupported ? (
+          <div className="countdown-reveal mt-6 w-full">
+            <Countdown3D
+              days={countdown.days}
+              hours={countdown.hours}
+              minutes={countdown.minutes}
+              seconds={countdown.seconds}
+              isMobile={isMobile}
+              reducedMotion={reducedMotion}
+            />
+          </div>
         ) : (
           <div className="countdown-reveal mt-10 w-full grid grid-cols-2 sm:grid-cols-4 gap-3.5 sm:gap-5 md:gap-6">
             <CountdownMonolith
