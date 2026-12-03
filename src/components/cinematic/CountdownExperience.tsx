@@ -138,10 +138,10 @@ export function CountdownExperience() {
           >
             <Sparkles className="mx-auto mb-4 h-10 w-10 text-[#afdd6c]" />
             <p className="font-[family-name:var(--font-display)] text-[clamp(2rem,7vw,4.5rem)] font-black tracking-[0.12em] text-metallic-gold">
-              IT&apos;S MOVIE DATE DAY!
+              IT&apos;S DOOMSDAY LIBRE DAY!
             </p>
             <p className="mt-4 font-[family-name:var(--font-display)] text-base sm:text-xl text-white/85">
-              Avengers: Doomsday awaits — let&apos;s make tonight unforgettable.
+              Avengers: Doomsday is here — thank you kaayo for the treat!
             </p>
           </motion.div>
         ) : (
@@ -170,8 +170,8 @@ export function CountdownExperience() {
         )}
 
         <p className="countdown-reveal mt-10 max-w-lg text-sm sm:text-base text-white/70 leading-relaxed">
-          Two seats in the dark, one blockbuster adventure, and every second
-          leading up to December 21, 2026.
+          One blockbuster movie, one legendary sponsor, and every second
+          counting down to December 21, 2026.
         </p>
 
         <div className="countdown-reveal mt-9 flex flex-wrap items-center justify-center gap-3.5">
@@ -195,7 +195,7 @@ export function CountdownExperience() {
         </div>
 
         <footer className="mt-16 pt-6 border-t border-white/10 w-full max-w-md text-center font-mono text-[10px] uppercase tracking-[0.26em] text-white/35">
-          AVENGERS: DOOMSDAY · MOVIE DATE INVITATION · DEC 21, 2026
+          AVENGERS: DOOMSDAY · LIBREHA KOS DOOMSDAY · DEC 21, 2026
         </footer>
       </div>
     </section>

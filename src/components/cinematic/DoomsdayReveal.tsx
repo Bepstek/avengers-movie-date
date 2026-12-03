@@ -149,7 +149,7 @@ export function DoomsdayReveal() {
 
       <div className="relative z-10 max-w-5xl mx-auto flex flex-col items-center">
         <p className="doomsday-anim doomsday-eyebrow opacity-0 font-mono text-[10px] sm:text-xs uppercase tracking-[0.42em] text-[#afdd6c]/85 mb-4 sm:mb-6">
-          Chapter 01 · The Event of the Year
+          Chapter 01 · The Most Urgent Mission of 2026
         </p>
 
         {/* Stage 1: AVENGERS */}
@@ -176,7 +176,7 @@ export function DoomsdayReveal() {
 
         {/* Main Tagline */}
         <p className="doomsday-anim doomsday-tagline opacity-0 mt-5 max-w-xl font-[family-name:var(--font-display)] text-base sm:text-xl italic leading-relaxed text-white/85">
-          &ldquo;Some dates are worth saving the universe for.&rdquo;
+          &ldquo;Some tickets are worth saving the universe for.&rdquo;
         </p>
 
         {/* Cinematic Push CTA */}

@@ -84,7 +84,7 @@ export function MovieTheater({ curtainsOpen, children }: MovieTheaterProps) {
         className="pointer-events-none mt-4 flex items-center justify-center gap-3 text-[10px] font-mono uppercase tracking-[0.3em] text-[#afdd6c]/60"
       >
         <span className="h-[1px] w-10 bg-gradient-to-r from-transparent to-[#afdd6c]/50" />
-        <span>ROW G · SEATS 07 &amp; 08 RESERVED</span>
+        <span>ROW G · IMAX TICKET + POPCORN SPONSORSHIP</span>
         <span className="h-[1px] w-10 bg-gradient-to-l from-transparent to-[#afdd6c]/50" />
       </div>
     </div>

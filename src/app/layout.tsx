@@ -31,12 +31,12 @@ const jetbrains = JetBrains_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "AVENGERS: DOOMSDAY — A Cinematic Movie Date Invitation",
+  title: "AVENGERS: DOOMSDAY — Libreha Kos Doomsday Pleaseeeeeee!",
   description:
-    "Some dates are worth saving the universe for. An immersive cinematic movie date invitation for December 21, 2026.",
+    "Please treat me to Avengers: Doomsday! Libreha kos Doomsday pleaseeeeeee — December 21, 2026.",
   openGraph: {
-    title: "AVENGERS: DOOMSDAY — December 21, 2026",
-    description: "Some dates are worth saving the universe for.",
+    title: "AVENGERS: DOOMSDAY — Please Treat Me to Doomsday!",
+    description: "Libreha kos Doomsday pleaseeeeeee! December 21, 2026.",
     type: "website",
   },
 };

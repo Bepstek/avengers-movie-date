@@ -113,7 +113,7 @@ export function DoomsdayRecapView() {
             className="inline-flex items-center gap-2 rounded-full border border-[#2fbf4f]/40 bg-[#2fbf4f]/10 px-3.5 py-1.5 font-mono text-[11px] uppercase tracking-[0.2em] text-[#c7f2a4] transition-colors hover:bg-[#2fbf4f]/25"
           >
             <ArrowLeft className="h-3.5 w-3.5" />
-            <span>Back to Movie Date</span>
+            <span>Back to Doomsday</span>
           </Link>
 
           <div className="hidden md:flex items-center gap-2 font-mono text-[11px] uppercase tracking-[0.24em] text-white/60">
@@ -198,7 +198,7 @@ export function DoomsdayRecapView() {
             Every Earth designation, Infinity &amp; Multiverse Saga turning point,
             Doctor Doom&apos;s comic &amp; MCU dossier, Franklin Richards, the X-Men,
             Jonathan Hickman&apos;s Secret Wars (2015), verified theories, and
-            watchlists—ready for our December 21, 2026 movie night.
+            watchlists—ready for our December 21, 2026 Doomsday libre watch day.
           </p>
 
           {/* Quick Jump Pills on Mobile */}
@@ -782,7 +782,7 @@ export function DoomsdayRecapView() {
                 className="inline-flex items-center gap-2.5 rounded-full border border-[#2fbf4f]/60 bg-gradient-to-r from-[#125c26] via-[#2fbf4f] to-[#197a32] px-7 py-3.5 font-mono text-xs font-bold uppercase tracking-[0.24em] text-[#031006] shadow-[0_0_36px_rgba(47,191,79,0.4)] hover:shadow-[0_0_52px_rgba(47,191,79,0.7)] transition-all"
               >
                 <ArrowLeft className="h-4 w-4" />
-                <span>Return to Our December 21 Movie Date</span>
+                <span>Return to Libreha Kos Doomsday</span>
               </Link>
             </div>
           </section>

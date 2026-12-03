@@ -18,8 +18,8 @@ function downloadCalendarInvite() {
     "DTSTAMP:20261203T040000Z",
     "DTSTART;TZID=Asia/Manila:20261221T190000",
     "DTEND;TZID=Asia/Manila:20261221T223000",
-    "SUMMARY:Movie Date: Avengers: Doomsday",
-    "DESCRIPTION:One movie. Two seats. One unforgettable night. I can't promise we'll save the universe, but I can promise I'll make this movie date special.",
+    "SUMMARY:Avengers: Doomsday — Libre Day!",
+    "DESCRIPTION:Officially sponsored! Thank you kaayo for treating me to Avengers: Doomsday on December 21, 2026!",
     "END:VEVENT",
     "END:VCALENDAR",
   ].join("\r\n");
@@ -28,7 +28,7 @@ function downloadCalendarInvite() {
   const url = URL.createObjectURL(blob);
   const a = document.createElement("a");
   a.href = url;
-  a.download = "Avengers-Doomsday-Movie-Date.ics";
+  a.download = "Avengers-Doomsday-Libre-Day.ics";
   document.body.appendChild(a);
   a.click();
   document.body.removeChild(a);
@@ -148,20 +148,20 @@ export function DateConfirmation() {
       <div className="relative z-10 w-full max-w-3xl mx-auto flex flex-col items-center">
         <div className="confirm-title inline-flex items-center gap-2 rounded-full border border-[#afdd6c]/45 bg-[#afdd6c]/12 px-4 py-1.5 font-mono text-[10px] sm:text-xs font-semibold uppercase tracking-[0.3em] text-[#cae699] mb-5">
           <Heart className="h-3.5 w-3.5 fill-[#46e66b] text-[#46e66b]" />
-          <span>MISSION CONFIRMED</span>
+          <span>SPONSORSHIP CONFIRMED</span>
         </div>
 
         {/* Main Confirmation Title */}
         <h2 className="confirm-title font-[family-name:var(--font-display)] text-[clamp(2.5rem,10vw,5.8rem)] font-black leading-none tracking-[0.12em] text-metallic-gold">
-          IT&apos;S A DATE!
+          YES! LIBRE NA!
         </h2>
 
         {/* Supporting Message */}
         <p className="confirm-subtitle mt-4 sm:mt-5 font-[family-name:var(--font-display)] text-base sm:text-2xl text-white/90">
-          &ldquo;Looks like we&apos;re assembling for a movie night!&rdquo;
+          &ldquo;Officially sponsored! Thank you kaayo, my real-life Avenger!&rdquo;
         </p>
 
-        {/* Luxury Collector's Movie Date Confirmation Card */}
+        {/* Luxury Collector's Sponsored Ticket Card */}
         <div className="perspective-1200 mt-9 w-full max-w-xl">
           <motion.div
             onPointerMove={handlePointerMove}
@@ -175,13 +175,13 @@ export function DateConfirmation() {
               <div className="flex items-center gap-2.5">
                 <Ticket className="h-5 w-5 text-[#afdd6c]" />
                 <span className="font-mono text-[10px] sm:text-xs font-semibold uppercase tracking-[0.26em] text-[#afdd6c]">
-                  VIP ADMIT TWO · RESERVED PASS
+                  OFFICIAL LIBRE PASS · SPONSORED TICKET
                 </span>
               </div>
               <Sparkles className="h-4 w-4 text-[#58e66d]" />
             </div>
 
-            {/* Structured Movie Date Details */}
+            {/* Structured Movie Details */}
             <div className="mt-6 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-5">
               <div className="sm:col-span-3 rounded-xl border border-white/10 bg-black/40 p-4">
                 <p className="font-mono text-[10px] uppercase tracking-[0.28em] text-white/45">
@@ -211,11 +211,12 @@ export function DateConfirmation() {
               </div>
             </div>
 
-            {/* Heartfelt Promise */}
+            {/* Heartfelt / Funny Promise */}
             <div className="mt-6 rounded-xl border border-[#afdd6c]/25 bg-gradient-to-r from-[#23cb36]/12 via-transparent to-[#afdd6c]/12 p-4 sm:p-5">
               <p className="font-[family-name:var(--font-display)] text-sm sm:text-base italic leading-relaxed text-white/90">
                 &ldquo;I can&apos;t promise we&apos;ll save the universe, but I can
-                promise I&apos;ll make this movie date special.&rdquo;
+                promise I&apos;ll be forever grateful that you treated me to
+                Doomsday! (Libreha pud kog popcorn pleaseeeeeee!)&rdquo;
               </p>
             </div>
           </motion.div>

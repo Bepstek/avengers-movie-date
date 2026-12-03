@@ -11,16 +11,16 @@ import { CinematicButton } from "@/components/ui/CinematicButton";
 
 const THOUGHTFUL_RESPONSES = [
   {
-    title: "Take All the Time You Need",
-    body: "Even the greatest heroes pause before an epic adventure. No pressure at all — I'll keep two velvet seats warm and extra buttered popcorn on standby whenever you're ready.",
+    title: "Sige Na Pleaseeeeeee!",
+    body: "Even Doctor Strange checked 14,000,605 futures and in ALL of them, ikaw ang nilibre nako sa Avengers: Doomsday. Promise, I'll be super grateful — libreha kos Doomsday pleaseeeeeee!",
   },
   {
-    title: "No Rush Across Any Timeline",
-    body: "Out of 14,000,605 possible futures, the best one is simply whenever you feel ready. Take your time — the invitation stays open for you.",
+    title: "Think About the Multiverse Karma",
+    body: "Treat someone to Avengers: Doomsday and the universe will bless your wallet tenfold. Plus I'll even hold the popcorn and drinks for us!",
   },
   {
-    title: "Two Seats, Zero Pressure",
-    body: "Whether it's a yes today or after you think it over, you're still my favorite co-star. Whenever you decide, the big screen will be waiting.",
+    title: "No Pressure... Just Dramatic Begging",
+    body: "Take all the time you need to check your budget, boss. I'll just be right here dramatically staring at Doctor Doom until you say sige na!",
   },
 ];
 
@@ -129,13 +129,17 @@ export function DateInvitation() {
         <div className="flex flex-col items-center text-center">
           {/* Staged Opening Line */}
           <p className="invite-reveal font-mono text-[11px] sm:text-xs font-semibold uppercase tracking-[0.34em] text-[#afdd6c]">
-            I HAVE ONE IMPORTANT QUESTION...
+            I HAVE ONE VERY IMPORTANT REQUEST...
           </p>
 
-          {/* Main Romantic Question */}
+          {/* Main Request */}
           <h2 className="invite-reveal mt-5 font-[family-name:var(--font-display)] text-[clamp(1.75rem,5.4vw,3.5rem)] font-bold leading-[1.15] tracking-[0.06em] text-metallic">
-            WOULD YOU GO ON A MOVIE DATE WITH ME?
+            PLEASE TREAT ME TO DOOMSDAY!
           </h2>
+
+          <p className="invite-reveal mt-3 font-[family-name:var(--font-display)] text-lg sm:text-2xl font-bold tracking-[0.06em] text-metallic-gold">
+            &ldquo;libreha kos doomsday pleaseeeeeee&rdquo;
+          </p>
 
           {/* Movie & Date Pill Strip */}
           <div className="invite-reveal mt-7 flex flex-wrap items-center justify-center gap-3 sm:gap-4">
@@ -151,10 +155,10 @@ export function DateInvitation() {
 
           {/* Poetic Line */}
           <p className="invite-reveal mt-6 max-w-lg font-[family-name:var(--font-display)] text-base sm:text-xl italic text-white/85">
-            &ldquo;One movie. Two seats. One unforgettable night.&rdquo;
+            &ldquo;One blockbuster movie. One legendary sponsor. Zero regrets (plus popcorn please).&rdquo;
           </p>
 
-          {/* Interactive Invitation Buttons */}
+          {/* Interactive Buttons */}
           <div className="invite-reveal mt-9 flex flex-col sm:flex-row items-center justify-center gap-4 w-full sm:w-auto">
             <CinematicButton
               variant="gold"
@@ -164,7 +168,7 @@ export function DateInvitation() {
               className="w-full sm:w-auto min-w-[230px]"
             >
               <Heart className="h-4 w-4 fill-current" />
-              <span>{dateAccepted ? "CELEBRATE AGAIN!" : "YES, LET'S GO!"}</span>
+              <span>{dateAccepted ? "CELEBRATE AGAIN!" : "SIGE NA, LIBRE TAKA!"}</span>
             </CinematicButton>
 
             <CinematicButton
@@ -175,7 +179,7 @@ export function DateInvitation() {
               className="w-full sm:w-auto"
             >
               <Popcorn className="h-4 w-4 text-[#afdd6c]" />
-              <span>I NEED TO THINK ABOUT IT</span>
+              <span>PAG-HUNA-HUNA SA KO</span>
             </CinematicButton>
           </div>
 

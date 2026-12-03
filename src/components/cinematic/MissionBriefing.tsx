@@ -8,8 +8,8 @@ import { useAudio } from "@/hooks/useAudio";
 import { CinematicButton } from "@/components/ui/CinematicButton";
 
 const MISSION_FIELDS = [
-  { label: "MISSION", value: "MOVIE DATE" },
-  { label: "TARGET", value: "SOMEONE SPECIAL" },
+  { label: "MISSION", value: "LIBREHA KOS DOOMSDAY" },
+  { label: "SPONSOR", value: "YOU (MY HERO)" },
   { label: "MOVIE", value: "AVENGERS: DOOMSDAY" },
   { label: "DATE", value: "DECEMBER 21, 2026" },
 ];
@@ -193,8 +193,9 @@ export function MissionBriefing() {
               <span>ENCRYPTED VOICE TRANSMISSION</span>
             </div>
             <p className="font-[family-name:var(--font-display)] text-base sm:text-xl leading-relaxed text-white/95">
-              &ldquo;The universe might be facing its greatest threat, but
-              there&apos;s one mission I&apos;d rather not do alone.&rdquo;
+              &ldquo;The universe might be facing its greatest threat, pero mas
+              dako nga threat kung di ko makatan-aw — libreha kos Doomsday
+              pleaseeeeeee!&rdquo;
             </p>
           </div>
 
@@ -202,7 +203,7 @@ export function MissionBriefing() {
           <div className="mission-reveal relative z-10 mt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div className="flex items-center gap-2 font-mono text-[10px] uppercase tracking-[0.22em] text-white/45">
               <Lock className="h-3.5 w-3.5 text-[#23cb36]" />
-              <span>CLEARANCE LEVEL: ROMANTIC PRIORITY</span>
+              <span>CLEARANCE LEVEL: SPONSORSHIP PRIORITY</span>
             </div>
 
             <CinematicButton
