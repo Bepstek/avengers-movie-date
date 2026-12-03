@@ -1,0 +1,15 @@
+{
+  "headers": {
+    "x-nextjs-stale-time": "300",
+    "x-nextjs-prerender": "1",
+    "x-next-cache-tags": "_N_T_/layout,_N_T_/recap/layout,_N_T_/recap/page,_N_T_/recap"
+  },
+  "routeCache": {
+    "key": "/route-cache/APP_PAGE/a32a7e8d9bf55b302c5143c79b4bd9ed888fd77c95aab7eda0b9778cae2cfd4b/$/recap",
+    "owner": {
+      "kind": "APP_PAGE",
+      "sourceRoute": "/recap/page"
+    },
+    "isFallback": false
+  }
+}
